@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Tamil 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      overflow:hidden;
+      background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+      color:white;
+      height:100vh;
+    }
+
+    .screen{
+      position:absolute;
+      width:100%;
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      transition:1s ease;
+    }
+
+    .hidden{
+      opacity:0;
+      pointer-events:none;
+      transform:scale(0.9);
+    }
+
+    h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      font-family:'Great Vibes',cursive;
+      animation:glow 2s infinite alternate;
+    }
+
+    p{
+      font-size:1.1rem;
+      max-width:900px;
+      line-height:1.9;
+    }
+
+    button{
+      margin-top:25px;
+      padding:14px 32px;
+      border:none;
+      border-radius:30px;
+      background:#ff4d88;
+      color:white;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+      box-shadow:0 0 20px rgba(255,77,136,0.5);
+    }
+
+    button:hover{
+      transform:scale(1.05);
+    }
+
+    input{
+      padding:14px;
+      width:280px;
+      border:none;
+      border-radius:25px;
+      outline:none;
+      text-align:center;
+      font-size:1rem;
+      margin-top:20px;
+    }
+
+    .envelope{
+      position:relative;
+      width:300px;
+      height:200px;
+      background:#ff4d88;
+      cursor:pointer;
+      border-radius:10px;
+      transition:1s;
+      box-shadow:0 0 30px rgba(255,77,136,0.6);
+    }
+
+    .envelope::before{
+      content:'';
+      position:absolute;
+      top:0;
+      left:0;
+      width:0;
+      height:0;
+      border-left:150px solid transparent;
+      border-right:150px solid transparent;
+      border-top:100px solid #ff80aa;
+      transform-origin:top;
+      transition:1s;
+    }
+
+    .letter{
+      position:absolute;
+      width:90%;
+      height:80vh;
+      background:white;
+      color:#222;
+      padding:25px;
+      overflow-y:auto;
+      border-radius:15px;
+      transform:scale(0);
+      transition:1s;
+      line-height:1.8;
+      text-align:left;
+    }
+
+    .open::before{
+      transform:rotateX(180deg);
+    }
+
+    .show-letter{
+      transform:scale(1);
+    }
+
+    .hearts span{
+      position:absolute;
+      bottom:-50px;
+      color:#ff4d88;
+      font-size:20px;
+      animation:float 10s linear infinite;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+      }
+      100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+      }
+    }
+
+    @keyframes glow{
+      from{
+        text-shadow:0 0 10px #ff4d88;
+      }
+      to{
+        text-shadow:0 0 25px #ff99bb;
+      }
+    }
+
+    .final-text{
+      font-size:3rem;
+      font-family:'Great Vibes',cursive;
+    }
+
+    @media(max-width:600px){
+      h1{
+        font-size:2.8rem;
+      }
+
+      .letter{
+        width:95%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hearts">
+  <span style="left:10%; animation-delay:0s;">❤</span>
+  <span style="left:25%; animation-delay:2s;">❤</span>
+  <span style="left:40%; animation-delay:4s;">❤</span>
+  <span style="left:60%; animation-delay:1s;">❤</span>
+  <span style="left:75%; animation-delay:3s;">❤</span>
+  <span style="left:90%; animation-delay:5s;">❤</span>
+</div>
+
+<!-- Screen 1 -->
+<div class="screen" id="screen1">
+  <h1>Happy Birthday Tamil 💖</h1>
+  <button onclick="nextScreen('screen1','screen2')">Open Your Surprise</button>
+</div>
+
+<!-- Screen 2 -->
+<div class="screen hidden" id="screen2">
+  <h1>Enter Password 🔐</h1>
+  <input type="password" id="password" placeholder="Enter Password">
+  <button onclick="checkPassword()">Unlock</button>
+</div>
+
+<!-- Screen 3 -->
+<div class="screen hidden" id="screen3">
+  <h1>Click the Envelope 💌</h1>
+
+  <div class="envelope" id="envelope" onclick="openEnvelope()"></div>
+
+  <div class="letter" id="letter">
+    <p>
+Hi da!Many more happy returns of the day tamil ehh!Namma 10th la pesa arembecho adhu oru incident madiri tha iruku but ana apo la irundhu enakunu iruka bestfriend nee tha.Enaku ethanayo help la paniruka.Na una neraya hurt panirukanu enaku theriyum and nee adhu ellam edhuvumae manasula vechikama enkuda iruka adhu endha intension la enaku therila but enaku una pudikum rombaaaa adhu frnd ah,bestfriend ah,girlfrnd ah va edha venunalu nee eduthuko but point purinjiko enaku una rombaaaaaaaaa pudikum.Na clg pona first naal la irundhu enaku frnds set agala adha nenachu feel panirukan ana adhu romba feel pana vitathu illa nee.Actually na romba lucky tha una madiri oru frnd kedaika ana adhukunu romba scene podatha ipudi la solranu seriya konuduvan unna.
+
+Ava oruthana na love panaranu pona nee ethuvumae solala apavu pesitu tha irundha andha payan unkuda pesa kudathunu enoda phone la irundhu unaa block panuna avanae msg uh panuna ana nee romba naal kalichu na epudi irukanu keka call panuna endhayum manasula vechikama enaku ithuku la ena solrathunae therila nee yen ithana panara enaku ena matu solra la ivalavu la care panathanu nee matu yen panuna enaku?
+
+Unaku theriyathu srimathi pathi ava ena ena rumour kelapnunanu clg la neraya face panuna namma rendu pertha pathi adhula solla vendanu nenacha adhan solala ana enaku nyabagam iruka veraiku na solala apo epoachu solirukananu enaku nyabgam illa.Una nambuna alavuku yarayuma na nambala romba nambitan unna andha nambikai ku nee ena enaku kuduthanu enaku therila.
+
+Enga veetla iruka prechanaya enaku unkita solra apo oru madiri thayakama irunchu enana nee enoda family enga appa va avechu ena judge paniruvayo nu oru thought ana idhu matu unkita irundhu maraikara madiri oru feel irunchu adhan solitan.
+
+Nee first la irundhu na clg ponathula irundhae epo edachu ponnu kuda pesaranu sonalu enaku seriyana kadupagu ana kamichika matan avalavutha.
+
+Enaku mind read panara sakthi la illa adhu irunchuna romba nalla iruku yenna nee edayumae open ah pesitholaya mataingara enaku yosichu yosichae manda vedichiru pola iruku ana paravala unaku epudi pudikutho apudiyae iru ana emathiratha da na una romba nambitan.
+
+Itha namma pesa arembechathula irundhu unkuda iruka first birthday anyways enoda birthday ku nee enkuda iruka mata so intha birthday va konja special aka plan vechirukan ana edhuvum sothapama irundhana seri solra pecha inaiku oru naal achu kelu sothapeeratha.
+
+Aprm unoda kanna pathu pesarathu matu enala serious ah mudila adhuvum na try panunalu 5 seconds mela mudila adhu yen nu therila seriya.
+
+Aprm nee romba yosikatha aprm baya padatha evala love pani iva ena vitutu matha pasanaga kuda poiruvalonu seriya aprm love paniruvanonu bayanthutu olunga pesama irukatha.
+
+Enaku una dailyu pakanu adhunala na clg ponathuku aprm nee dailyu video call pananu ithu request ah kekala na order podran seriya.
+
+Neraya ponnuga un pinnadi suthunalu unmaya ena madiri unaku oru ponnu kedaika mata nalla nayabagam vechiko.
+
+Summa vantu athai ponnu kalyanam paniakva ava kuda pesava avala poi pathutu varavanu ena kadupethatha seriya.
+
+Onu illa enaku tension achuna aluvan aluthana wheezing varu wheezing vantha hospital poganu apudi poitu vanthu thirupi unkita tha polambuvan valikuthunu seriya andha polamabaratha keka nee ready na panu.
+
+Ana na aluvan nu solli enkita limit ah pesatha unaku thonarathu manasula patathu direct ah pesu seriya.
+
+Unaku theriyuma theriyadhanu enaku therila na romba sensitive nee voice konjam rise pani pesunavo illa vera tone la pesunavo enaku romba bayama iruku adhu epudi solrathu therila adhu elamae enga aappa nala tha seriya.
+
+Na yen unna drink pana vendanu sonanu unaku reason theriyadhu la enana enga appa first time kudichitu veetuku vantharu vantha apo sanda vanthu enga amma va adika poi na adhaya thaduka pona apo enaya adichu enoda thala poi poo chedi irukum la andha thoti la adichu mayangi viluntha anaiku enga appa drive panara nelamai la illa anaiku hospital porathukula enga amma pata padungrathu andha situation thirupi varavae kudathu yarukumae na unkuda illanalu unkuda iruka ponnu ku vara kudathu adhunala tha sonna.
+
+Intha reel pathurukaya andha silence phobia adhu ena na enala pesama iruka mudiyathu pesulana manda valiku apudiyae na pesarathu keka unaku pudikalana onnu pana mudiyathu unoda thala vidhi ketu tha aganu seriya romba la salichikatha.
+
+Na gunda tha irukan adhu enakae theriyum ana unaku ena pudichiruku solra enala adhu namba mudila ana enala odambu koraika mudila kannuku munadi sapadu patha sapadanu thonuthu ice cream sapadanu nenacha sapadama iruka mudila andha madiri tha apudiyae na romba weight ah irukarathunala unaku ena pudikalanu thonuchuna kuda soliru seriya na thappa la nenachika matan.
+
+Inu neraya iruku enaku solrathuku ana ithuvae nee padika mata adhunala ithu oda stop panara.Bye byeeee ❤️
+    </p>
+
+    <button onclick="nextScreen('screen3','screen4')">Next ❤️</button>
+  </div>
+</div>
+
+<!-- Final Screen -->
+<div class="screen hidden" id="screen4">
+  <div class="final-text">Did you like this? ❤️</div>
+  <p style="margin-top:20px;">No matter what... you'll always be special to me 💖</p>
+</div>
+
+<script>
+  function nextScreen(current,next){
+    document.getElementById(current).classList.add('hidden');
+    document.getElementById(next).classList.remove('hidden');
+  }
+
+  function checkPassword(){
+    const pass=document.getElementById('password').value;
+
+    if(pass==='143'){
+      nextScreen('screen2','screen3');
+    }
+    else{
+      alert('Wrong Password 💔');
+    }
+  }
+
+  function openEnvelope(){
+    document.getElementById('envelope').classList.add('open');
+    document.getElementById('letter').classList.add('show-letter');
+  }
+</script>
+
+</body>
+</html>
+```
+
+Password: `143`
